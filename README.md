@@ -33,7 +33,7 @@ Advanced unlock, speed, and choice — a prosumer tool that hands you
 options instead of one opinionated path. The org also holds the
 plugins that drive real applications from the deck.
 
-### [CameraConductor](https://github.com/CameraConductor)
+### [StudioEnsemble](https://github.com/StudioEnsemble)
 **One daemon, many cameras, lights and meters.**
 
 `conductord` controls multiple tethered cameras over USB/PTP and
