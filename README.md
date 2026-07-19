@@ -9,8 +9,9 @@ I like problems that start rough and get sharpened by building. A note, an annoy
 ## Organizations
 
 I build and maintain a few focused organizations. Three are product
-families. One is the shared ground they all stand on. The last is the
-bench everything else sits at.
+families. Two are the shared ground they stand on — the contracts
+underneath, the interface on top. The last is the bench everything
+else sits at.
 
 ### [TestingAutoPilot](https://github.com/TestingAutoPilot)
 **Declarative GUI testing and demo creator that runs the same plan on every platform.**
@@ -61,6 +62,20 @@ and the rules), `blueprints` (the shapes — how to build a recurring
 kind of thing), and `CommonTongue` (the contracts — the versioned
 schema and the per-language packages that realize it). The first two
 you read. The third you depend on.
+
+### [SurfaceWorks](https://github.com/SurfaceWorks)
+**The accessible interface layer the products wear.**
+
+A product here ships no UI of its own — it publishes a self-describing
+control surface, and SurfaceWorks turns that description into a live,
+screen-reader-first interface, generically, with no product-specific
+code. It holds `Lucidity` (the reference renderer), `Palette` (the
+catalogue of control widgets a renderer draws), and `Codex` (the
+cross-vendor vocabulary of what a control *means*). The vocabularies
+are recommended and grow by pull request — align to them for interop,
+or roll your own and still render.
+
+_Work in progress — the CommonTongue contract it renders is being finalized._
 
 ### [jschwefel-workshop](https://github.com/jschwefel-workshop)
 **The bench: the one-offs that aren't part of a family.**
